@@ -2,18 +2,18 @@
 
 A **Linear-inspired** issue tracker, built for the Clone Hackathon by **SoloLeveling**. This is an independent demonstration project, not affiliated with or endorsed by Linear.
 
-## What works
+## Features
 
 - Responsive dark workspace with project navigation, issue list and progress metrics.
 - Create, edit and delete issues. Each issue has an ID, title, description, status, priority, assignee and project.
-- Issue grouping by status, view filters, project filters and full-text search.
-- Keyboard shortcuts: **C** to create, **Ctrl/⌘ K** to search and **Esc** to dismiss dialogs.
-- Browser-local persistence via localStorage. Sample issues seed the experience on first visit.
-- Unit tests for the issue model, TypeScript production build and GitHub Actions verification.
+- Group issues by status; filter by view or project; search across IDs and text.
+- Keyboard shortcuts: **C** to create, **Ctrl/⌘ K** to search, **Esc** to dismiss dialogs.
+- Browser-local persistence via localStorage; sample issues on first visit.
+- Unit tests for issue logic, TypeScript production build and GitHub Actions verification.
 
-## Get started
+## Start locally
 
-Requires Node.js 20.19+ / 22.12+.
+Node.js 20.19+ or 22.12+ recommended.
 
 ```bash
 npm install
@@ -22,23 +22,23 @@ npm test
 npm run build
 ```
 
-Visit the localhost URL Vite prints. To deploy, import this repository into Vercel with framework **Vite**, build command `npm run build`, and output directory `dist`.
+Open the development URL printed by Vite. For Vercel deployment, import this repository with the Vite framework preset, build command `npm run build` and output directory `dist`.
 
 ## Scope and limitations
 
-This MVP intentionally uses **localStorage**, so issues are specific to each browser and are not shared across users or devices. It does not claim to implement real authentication, teams, comments, notifications, server persistence, or live collaboration. The notifications icon is decorative. These are planned future phases.
+This MVP intentionally uses **localStorage**. Issues exist only within the current browser; there is no backend, sign-in, multi-user sharing, comments or real-time collaboration. The notification icon is decorative. These are future roadmap items, not implemented functionality.
 
-## Next phases
+## Roadmap
 
-1. Authenticated organizations, teams, membership and issue permissions.
-2. Postgres-backed API for issues, projects, users, workflow states, comments and audit history.
-3. Optimistic writes, offline/online handling, server search, activity timeline and keyboard command palette.
-4. Playwright cross-browser tests, accessibility audit, performance measurement and deployment verification.
+1. Authentication and organization/team permissions.
+2. PostgreSQL-backed API for issues, projects, users, workflow states, comments and activity.
+3. Server search, optimistic writes, activity timeline and keyboard command palette.
+4. Playwright E2E tests, accessibility and performance audits and live deployment verification.
 
-## Intellectual property
+## Originality
 
-This is an original educational implementation inspired by the **interaction patterns** of issue-tracking software. No proprietary source code, brand assets or private APIs are used.
+This is an original educational implementation inspired by the interaction patterns of modern issue-tracking software. It does not reuse proprietary source code, brand assets or private APIs.
 
-## Project team
+## Team
 
 SoloLeveling · [Gaushik2008](https://github.com/Gaushik2008)
