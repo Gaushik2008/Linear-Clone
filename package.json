@@ -7,12 +7,15 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "vitest run src",
+    "start": "node server/index.mjs",
+    "test:api": "node --test server/api.test.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "express": "^5.1.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.7.0",
@@ -20,6 +23,9 @@
     "@types/react-dom": "^18.3.5",
     "typescript": "^5.7.2",
     "vite": "^6.0.5",
-    "vitest": "^2.1.8"
+    "vitest": "^3.2.6"
+  },
+  "engines": {
+    "node": ">=22.13.0"
   }
 }

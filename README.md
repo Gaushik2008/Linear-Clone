@@ -42,3 +42,7 @@ This is an original educational implementation inspired by the interaction patte
 ## Team
 
 SoloLeveling · [Gaushik2008](https://github.com/Gaushik2008)
+
+## Full-stack development branch
+
+Node 22.13+ is required. Run npm install, npm start (API on port 3001), then npm run dev in a second terminal. Register an account. For production run npm run build then npm start. SQLite stores private account issues in linear.sqlite (set DB_PATH to a persistent volume). Set COOKIE_SECURE=true behind HTTPS. Run npm run test:api for integration checks. This phase uses SQLite rather than PostgreSQL; shared teams, comments, deployment and browser E2E are still pending. The old local demo is not automatically imported.
